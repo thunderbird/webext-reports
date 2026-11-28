@@ -1,5 +1,5 @@
 {
-  "generated": 1795814602317,
+  "generated": 1795901041651,
   "supported_versions": [
     91,
     102,
@@ -5196,18 +5196,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.0.8",
+          "extVersion": "1.0.11",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044320/whorl-1.0.8-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055946/whorl-1.0.11-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.8",
+          "extVersion": "1.0.11",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044320/whorl-1.0.8-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055946/whorl-1.0.11-tb.xpi?src="
         }
       ],
       "badges": []
@@ -6423,6 +6423,33 @@
       "badges": []
     },
     {
+      "id": "biv@umtcar.be",
+      "name": "UMT-CAR – BIV & autokosten",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990711-32.png?modified=96d6fcb6",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990711-64.png?modified=96d6fcb6"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.0.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056370/umt_car_biv_autokosten-1.0.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056370/umt_car_biv_autokosten-1.0.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "black-menu-for-google@carlosjeurissen.com",
       "name": "Black Menu for Google™",
       "icons": {
@@ -7026,18 +7053,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "120.4",
+          "extVersion": "120.8",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055606/cardbook-120.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056383/cardbook-120.8-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "120.4",
+          "extVersion": "120.8",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055606/cardbook-120.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056383/cardbook-120.8-tb.xpi?src="
         }
       ],
       "badges": []
@@ -8090,18 +8117,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.0.2",
+          "extVersion": "1.0.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053354/tab_composer-1.0.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055955/tab_composer-1.0.3-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.2",
+          "extVersion": "1.0.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053354/tab_composer-1.0.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055955/tab_composer-1.0.3-tb.xpi?src="
         }
       ],
       "badges": []
@@ -8868,6 +8895,33 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051981/csv2mail-1.0.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "cta-buttons@mattes.addon",
+      "name": "CTA-Buttons",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990712-32.png?modified=4dbb72c8",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990712-64.png?modified=4dbb72c8"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.2.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056375/cta_buttons-1.2.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.2.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056375/cta_buttons-1.2.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -10050,11 +10104,19 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "5.3.13",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055917/provider_fur_exchange_activesync-5.3.13-tb.xpi?src="
         },
         {
           "appVersion": "153",
-          "type": "current-esr"
+          "type": "current-esr",
+          "extVersion": "5.3.13",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055917/provider_fur_exchange_activesync-5.3.13-tb.xpi?src="
         }
       ],
       "badges": []
@@ -11203,18 +11265,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.0.0",
+          "extVersion": "1.1.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051280/emojery-1.0.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056390/emojery-1.1.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.0",
+          "extVersion": "1.1.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051280/emojery-1.0.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056390/emojery-1.1.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -16298,10 +16360,10 @@
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.29",
+          "extVersion": "0.31",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1052899/calendar_event_from_email_with_date_detection-0.29-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055942/calendar_event_from_email_with_date_detection-0.31-tb.xpi?src="
         }
       ],
       "badges": []
@@ -24902,18 +24964,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.5.11",
+          "extVersion": "0.5.12",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055713/spamdata-0.5.11-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055945/spamdata-0.5.12-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.5.11",
+          "extVersion": "0.5.12",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055713/spamdata-0.5.11-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055945/spamdata-0.5.12-tb.xpi?src="
         }
       ],
       "badges": []
@@ -24929,18 +24991,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "4.1.2",
+          "extVersion": "4.1.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056351/addon-4.1.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056372/addon-4.1.3-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.1.2",
+          "extVersion": "4.1.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056351/addon-4.1.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056372/addon-4.1.3-tb.xpi?src="
         }
       ],
       "badges": []
@@ -26785,18 +26847,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "3.2.0",
+          "extVersion": "3.2.1",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056348/thunderai_sparks-3.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056379/thunderai_sparks-3.2.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.2.0",
+          "extVersion": "3.2.1",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056348/thunderai_sparks-3.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056379/thunderai_sparks-3.2.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -26920,18 +26982,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "3.10.0",
+          "extVersion": "3.12.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051441/ai_mail_assistant-3.10.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056376/ai_mail_assistant-3.12.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.10.0",
+          "extVersion": "3.12.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051441/ai_mail_assistant-3.10.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056376/ai_mail_assistant-3.12.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -29218,33 +29280,6 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1050020/domain_mail_organizer-0.1.14-tb.xpi?src="
-        }
-      ],
-      "badges": []
-    },
-    {
-      "id": "uBird@celenity.dev",
-      "name": "uBird",
-      "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989489-32.png?modified=665edeb6",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989489-64.png?modified=665edeb6"
-      },
-      "compat": [
-        {
-          "appVersion": "161",
-          "type": "release",
-          "extVersion": "1.76.0",
-          "isWebExtension": true,
-          "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055415/ubird-1.76.0-tb.xpi?src="
-        },
-        {
-          "appVersion": "153",
-          "type": "current-esr",
-          "extVersion": "1.76.0",
-          "isWebExtension": true,
-          "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055415/ubird-1.76.0-tb.xpi?src="
         }
       ],
       "badges": []
