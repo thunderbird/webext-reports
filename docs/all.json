@@ -1,5 +1,5 @@
 {
-  "generated": 1795987841560,
+  "generated": 1796073940863,
   "supported_versions": [
     91,
     102,
@@ -892,18 +892,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "2.6.10",
+          "extVersion": "2.6.11",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055534/correct_identity-2.6.10-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056043/correct_identity-2.6.11-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "2.6.10",
+          "extVersion": "2.6.11",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055534/correct_identity-2.6.10-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056043/correct_identity-2.6.11-tb.xpi?src="
         }
       ],
       "alternatives": [
@@ -1651,6 +1651,33 @@
       "badges": []
     },
     {
+      "id": "{9bd702ee-b587-4f54-934c-fc4df9a28d21}",
+      "name": "Shared Mailbox Stays Unread",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990699-32.png?modified=498508bd",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990699-64.png?modified=498508bd"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "2.0.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056328/shared_mailbox_stays_unread-2.0.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "2.0.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056328/shared_mailbox_stays_unread-2.0.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "{9c21158b-2c76-4d0a-980a-c51fc9cefaa7}",
       "name": "Mailbox Alert",
       "icons": {
@@ -2206,6 +2233,25 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1019725/ansitel_click_to_dial_mt2-1.6-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "{CC1FC7EB-79F7-4A28-B12C-731304F16E53}",
+      "name": "Maximize Message Pane",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/1/1392-32.png?modified=8ca77fcc",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/1/1392-64.png?modified=8ca77fcc"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release"
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr"
         }
       ],
       "badges": []
@@ -3825,33 +3871,6 @@
       "badges": []
     },
     {
-      "id": "acus@bitkeks.eu",
-      "name": "acus",
-      "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/988/988297-32.png?modified=e48a53c4",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/988/988297-64.png?modified=e48a53c4"
-      },
-      "compat": [
-        {
-          "appVersion": "161",
-          "type": "release",
-          "extVersion": "0.3.1",
-          "isWebExtension": true,
-          "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1020566/acus-0.3.1-tb.xpi?src="
-        },
-        {
-          "appVersion": "153",
-          "type": "current-esr",
-          "extVersion": "0.3.1",
-          "isWebExtension": true,
-          "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1020566/acus-0.3.1-tb.xpi?src="
-        }
-      ],
-      "badges": []
-    },
-    {
       "id": "addAccent@jeanlaroche.github.io",
       "name": "AddAccents",
       "icons": {
@@ -5086,28 +5105,28 @@
       "badges": []
     },
     {
-      "id": "arcus@bitkeks.eu",
-      "name": "Arcus",
+      "id": "archiveNG@neeteran",
+      "name": "archiveNG",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/988/988448-32.png?modified=464e7e93",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/988/988448-64.png?modified=464e7e93"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990599-32.png?modified=2de02f1f",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990599-64.png?modified=2de02f1f"
       },
       "compat": [
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.9.1",
+          "extVersion": "0.13.4",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1021750/arcus-0.9.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056344/archiveng-0.13.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.9.1",
+          "extVersion": "0.13.4",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1021750/arcus-0.9.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056344/archiveng-0.13.4-tb.xpi?src="
         }
       ],
       "badges": []
@@ -6929,7 +6948,11 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "2.6.10",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1046231/calendarproject_tools_gantt_year_view_planner-2.6.10-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -7782,18 +7805,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "7.1.9",
+          "extVersion": "8.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1050144/clippings_for_thunderbird-7.1.9-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056444/clippings_for_thunderbird-8.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "7.1.9",
+          "extVersion": "8.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1050144/clippings_for_thunderbird-7.1.9-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056444/clippings_for_thunderbird-8.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -7902,6 +7925,33 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1048306/codesnap_generate_code_images-0.0.2-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "codex-thunderbird-bridge@local.edward",
+      "name": "Tiedragon AI Bridge for Thunderbird",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990649-32.png?modified=ffc6bfc3",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990649-64.png?modified=ffc6bfc3"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "0.16.3",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056395/tiedragon_ai_bridge_for_thunderbird-0.16.3-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.16.3",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056395/tiedragon_ai_bridge_for_thunderbird-0.16.3-tb.xpi?src="
         }
       ],
       "badges": []
@@ -11168,7 +11218,11 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "4.9.58",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053649/expression_power_messagecalendar_search_ng-4.9.58-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -13523,11 +13577,19 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "5.3.6",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055918/google_4_tbsync-5.3.6-tb.xpi?src="
         },
         {
           "appVersion": "153",
-          "type": "current-esr"
+          "type": "current-esr",
+          "extVersion": "5.3.6",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055918/google_4_tbsync-5.3.6-tb.xpi?src="
         }
       ],
       "badges": []
@@ -13866,7 +13928,11 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "2.5.4",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051215/header_tools_lite-2.5.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -14269,18 +14335,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.0.0",
+          "extVersion": "1.0.2",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056405/image_compressor-1.0.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056415/image_compressor-1.0.2-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.0",
+          "extVersion": "1.0.2",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056405/image_compressor-1.0.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056415/image_compressor-1.0.2-tb.xpi?src="
         }
       ],
       "badges": []
@@ -14322,7 +14388,11 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "3.4.12",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044866/attachment_viewer_view_in_a_tab_slideshow-3.4.12-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -16599,18 +16669,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.12.30",
+          "extVersion": "0.12.31",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055880/mail_ai_assist-0.12.30-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056039/mail_ai_assist-0.12.31-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.12.30",
+          "extVersion": "0.12.31",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055880/mail_ai_assist-0.12.30-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056039/mail_ai_assist-0.12.31-tb.xpi?src="
         }
       ],
       "badges": []
@@ -17445,6 +17515,33 @@
       "badges": []
     },
     {
+      "id": "manictime-tracker@jhit.org",
+      "name": "Manictime Tracker for Thunderbird",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990327-32.png?modified=ba93387f",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990327-64.png?modified=ba93387f"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.17",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056338/manictime_tracker_fur_thunderbird-1.17-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.17",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056338/manictime_tracker_fur_thunderbird-1.17-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "mark-all-as-read@fredy.gr",
       "name": "Mark All As Read",
       "icons": {
@@ -17521,6 +17618,33 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1052352/mark_gmail_read-5.0.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "markallread@derivia.art",
+      "name": "Mark All Read (All Accounts)",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056441/mark_all_read_all_accounts-1.0.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056441/mark_all_read_all_accounts-1.0.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -19149,7 +19273,11 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "5.2.10",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051299/nostalgy_emails_verwalten_suchen_archivieren-5.2.10-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -24092,6 +24220,33 @@
       "badges": []
     },
     {
+      "id": "shimbilmax@gmail.com",
+      "name": "Magic Mail",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989320-32.png?modified=5c16f62c",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989320-64.png?modified=5c16f62c"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.1.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056326/magic_mail-1.1.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.1.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056326/magic_mail-1.1.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "show-link-href@example.com",
       "name": "Show Link Href",
       "icons": {
@@ -24290,18 +24445,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "4.3.3",
+          "extVersion": "4.2.9",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055836/signal_spam-4.3.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044006/signal_spam-4.2.9-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.3.3",
+          "extVersion": "4.2.9",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055836/signal_spam-4.3.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044006/signal_spam-4.2.9-tb.xpi?src="
         }
       ],
       "badges": []
@@ -24949,18 +25104,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "3.4.1",
+          "extVersion": "3.3.8",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055860/spambee-3.4.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044009/spambee-3.3.8-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.4.1",
+          "extVersion": "3.3.8",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055860/spambee-3.4.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044009/spambee-3.3.8-tb.xpi?src="
         }
       ],
       "badges": []
@@ -26563,18 +26718,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.2.0",
+          "extVersion": "0.3.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054729/texbird-0.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056425/texbird-0.3.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.2.0",
+          "extVersion": "0.3.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054729/texbird-0.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056425/texbird-0.3.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -28247,18 +28402,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.4.0",
+          "extVersion": "0.4.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055520/thundervim-0.4.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056439/thundervim-0.4.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.4.0",
+          "extVersion": "0.4.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055520/thundervim-0.4.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056439/thundervim-0.4.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -30497,7 +30652,11 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "4.10.31",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051267/xnote-4.10.31-tb.xpi?src="
         },
         {
           "appVersion": "153",
