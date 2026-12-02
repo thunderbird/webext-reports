@@ -1,5 +1,5 @@
 {
-  "generated": 1796160600147,
+  "generated": 1796247280822,
   "supported_versions": [
     91,
     102,
@@ -4883,11 +4883,19 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "2.1.5",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056558/date_time_formatter-2.1.5-tb.xpi?src="
         },
         {
           "appVersion": "153",
-          "type": "current-esr"
+          "type": "current-esr",
+          "extVersion": "2.1.5",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056558/date_time_formatter-2.1.5-tb.xpi?src="
         }
       ],
       "badges": []
@@ -16465,10 +16473,10 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.29",
+          "extVersion": "0.31",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1052899/calendar_event_from_email_with_date_detection-0.29-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055942/calendar_event_from_email_with_date_detection-0.31-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -17547,7 +17555,7 @@
     },
     {
       "id": "manictime-tracker@jhit.org",
-      "name": "Manictime Tracker for Thunderbird",
+      "name": "ManicTime Tracker for Thunderbird",
       "icons": {
         "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990327-32.png?modified=ba93387f",
         "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990327-64.png?modified=ba93387f"
@@ -20450,8 +20458,8 @@
       "id": "peczipper@piga.it",
       "name": "PEC Zipper",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989623-32.png?modified=a3610357",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989623-64.png?modified=a3610357"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989623-32.png?modified=cdebdfce",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989623-64.png?modified=cdebdfce"
       },
       "compat": [
         {
@@ -20623,6 +20631,33 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1045714/pinned_panel-1.6.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "pinyin-display@drhanada",
+      "name": "Pinyin Display",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990722-32.png?modified=c9b2446f",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990722-64.png?modified=c9b2446f"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056423/pinyin_display-1.0.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056423/pinyin_display-1.0.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -23680,18 +23715,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.5.4",
+          "extVersion": "1.5.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056409/seal-1.5.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056554/seal-1.5.5-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.5.4",
+          "extVersion": "1.5.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056409/seal-1.5.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056554/seal-1.5.5-tb.xpi?src="
         }
       ],
       "badges": []
@@ -24496,8 +24531,8 @@
       "id": "signal-spam@signal-spam.fr",
       "name": "Signal Spam",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/217/217293-32.png?modified=1534930204",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/217/217293-64.png?modified=1534930204"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/217/217293-32.png?modified=1796229208",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/217/217293-64.png?modified=1796229208"
       },
       "compat": [
         {
@@ -26311,6 +26346,33 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056373/ai_mail_auto_for_thunderbird-1.2.6-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "tb-chat@tedvask.github.io",
+      "name": "Chat View",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990687-32.png?modified=39d0b40f",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990687-64.png?modified=39d0b40f"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "0.4.2.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056407/chat_view-0.4.2.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.4.2.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056407/chat_view-0.4.2.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -29069,18 +29131,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.0.3",
+          "extVersion": "1.0.4",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055968/tonecraft-1.0.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056553/tonecraft-1.0.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.3",
+          "extVersion": "1.0.4",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055968/tonecraft-1.0.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056553/tonecraft-1.0.4-tb.xpi?src="
         }
       ],
       "badges": []
