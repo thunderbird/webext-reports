@@ -1349,6 +1349,7 @@ async function genStandardReport(extsJson, name, report) {
 
             newJson.addons.push({
                 id: extJson.guid,
+                slug: extJson.slug,
                 name: getDefaultName(extJson),
                 icons: extJson.icons,
                 compat,
