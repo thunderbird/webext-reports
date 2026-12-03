@@ -1,5 +1,5 @@
 {
-  "generated": 1796297560802,
+  "generated": 1796333269573,
   "supported_versions": [
     91,
     102,
@@ -2542,6 +2542,34 @@
       "badges": []
     },
     {
+      "id": "{e2d162d7-31b4-4b52-848a-9b89e441b172}",
+      "slug": "syllivell",
+      "name": "Syllivell",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990746-32.png?modified=7ea85d1e",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990746-64.png?modified=7ea85d1e"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.0.11",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056646/syllivell-1.0.11-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.11",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056646/syllivell-1.0.11-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "{e4525bf0-d34d-41b7-95a0-e71aa8fbde32}",
       "slug": "filelink-for-filesender",
       "name": "FileLink for FileSender",
@@ -2661,18 +2689,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "3.0",
+          "extVersion": "4.4",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1047271/email_cleanup_utilities-3.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056387/email_cleaner_email_cleanup_utilities-4.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.0",
+          "extVersion": "4.4",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1047271/email_cleanup_utilities-3.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056387/email_cleaner_email_cleanup_utilities-4.4-tb.xpi?src="
         }
       ],
       "badges": []
@@ -10838,18 +10866,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.3.0",
+          "extVersion": "0.4.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1048185/email_crm-0.3.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056443/email_crm-0.4.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.3.0",
+          "extVersion": "0.4.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1048185/email_crm-0.3.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056443/email_crm-0.4.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -11542,18 +11570,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "2.2.1",
+          "extVersion": "2.3.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055916/export_import_of_folders-2.2.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056634/export_import_of_folders-2.3.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "2.2.1",
+          "extVersion": "2.3.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055916/export_import_of_folders-2.2.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056634/export_import_of_folders-2.3.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -12966,18 +12994,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.4.4",
+          "extVersion": "0.5.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056218/folder_filter_scheduler-0.4.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056389/folder_filter_scheduler-0.5.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.4.4",
+          "extVersion": "0.5.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056218/folder_filter_scheduler-0.4.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056389/folder_filter_scheduler-0.5.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -12994,18 +13022,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.7.0",
+          "extVersion": "1.8.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056358/folder_full_text_search-1.7.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056446/folder_full_text_search-1.8.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.7.0",
+          "extVersion": "1.8.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056358/folder_full_text_search-1.7.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056446/folder_full_text_search-1.8.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -18392,15 +18420,19 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "4.1.4",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056352/markdown_here_revival-4.1.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.1.3",
+          "extVersion": "4.1.4",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055618/markdown_here_revival-4.1.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056352/markdown_here_revival-4.1.4-tb.xpi?src="
         }
       ],
       "badges": []
@@ -22545,18 +22577,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "2.8.3",
+          "extVersion": "2.8.5",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056321/quickarchiver-2.8.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056385/quickarchiver-2.8.5-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "2.8.3",
+          "extVersion": "2.8.5",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056321/quickarchiver-2.8.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056385/quickarchiver-2.8.5-tb.xpi?src="
         }
       ],
       "badges": []
@@ -24665,18 +24697,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.1.10",
+          "extVersion": "0.2.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055969/mailglade-0.1.10-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056401/mailglade-0.2.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.1.10",
+          "extVersion": "0.2.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055969/mailglade-0.1.10-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056401/mailglade-0.2.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -25463,18 +25495,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "4.2.9",
+          "extVersion": "4.3.4",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044006/signal_spam-4.2.9-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056559/signal_spam-4.3.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.2.9",
+          "extVersion": "4.3.4",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044006/signal_spam-4.2.9-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056559/signal_spam-4.3.4-tb.xpi?src="
         }
       ],
       "badges": []
@@ -26063,18 +26095,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.0.0",
+          "extVersion": "1.1.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054985/solidassist_for_thunderbird-1.0.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056386/solidassist_for_thunderbird-1.1.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.0",
+          "extVersion": "1.1.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054985/solidassist_for_thunderbird-1.0.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056386/solidassist_for_thunderbird-1.1.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -26203,18 +26235,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "4.1.3",
+          "extVersion": "4.2.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056372/addon-4.1.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056643/addon-4.2.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.1.3",
+          "extVersion": "4.2.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056372/addon-4.1.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056643/addon-4.2.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -28214,18 +28246,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "5.2.0",
+          "extVersion": "5.3.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055059/thunderai_chatgpt_gemini_claude_ollama-5.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056380/thunderai_chatgpt_gemini_claude_ollama-5.3.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "5.2.0",
+          "extVersion": "5.3.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055059/thunderai_chatgpt_gemini_claude_ollama-5.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056380/thunderai_chatgpt_gemini_claude_ollama-5.3.0-tb.xpi?src="
         }
       ],
       "badges": []
