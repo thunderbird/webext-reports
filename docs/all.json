@@ -1,5 +1,5 @@
 {
-  "generated": 1796333269573,
+  "generated": 1796419591831,
   "supported_versions": [
     91,
     102,
@@ -294,18 +294,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "3.5.1",
+          "extVersion": "3.5.2",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056046/pedantic_pdf_picture_packer-3.5.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056660/pedantic_pdf_picture_packer-3.5.2-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.5.1",
+          "extVersion": "3.5.2",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056046/pedantic_pdf_picture_packer-3.5.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056660/pedantic_pdf_picture_packer-3.5.2-tb.xpi?src="
         }
       ],
       "badges": []
@@ -1572,6 +1572,34 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1017021/evernote_tab-2.0.2-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "{89bcba5f-f2fd-4a34-9e71-a7bdbf8f9181}",
+      "slug": "audio-transcribe",
+      "name": "Audio Transcribe",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990707-32.png?modified=b4e40590",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990707-64.png?modified=b4e40590"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "0.2.5",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056533/audio_transcribe-0.2.5-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.2.5",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056533/audio_transcribe-0.2.5-tb.xpi?src="
         }
       ],
       "badges": []
@@ -11139,8 +11167,8 @@
       "slug": "emoji-sav",
       "name": "Emoji",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/988/988175-32.png?modified=4e674739",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/988/988175-64.png?modified=4e674739"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/988/988175-32.png?modified=1f471201",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/988/988175-64.png?modified=1f471201"
       },
       "compat": [
         {
@@ -11766,18 +11794,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.1.0",
+          "extVersion": "1.1.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056390/emojery-1.1.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056661/emojery-1.1.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.1.0",
+          "extVersion": "1.1.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056390/emojery-1.1.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056661/emojery-1.1.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -16079,6 +16107,34 @@
       "badges": []
     },
     {
+      "id": "kaushikduddala.reddit-link-cleaner@addons.thunderbird.net",
+      "slug": "reddit-email-link-cleaner",
+      "name": "Reddit Email Link Cleaner",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990727-32.png?modified=af55e629",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990727-64.png?modified=af55e629"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056442/reddit_email_link_cleaner_for_thunderbird-1.1.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056442/reddit_email_link_cleaner_for_thunderbird-1.1.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "kdrive-filelink@hifimage.com",
       "slug": "kdrive-for-filelink",
       "name": "kDrive for FileLink",
@@ -16555,8 +16611,8 @@
       "slug": "lightning-invitation-notifier",
       "name": "Lightning Invitation Notifier | LIN",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/769/769143-32.png?modified=8e4859ba",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/769/769143-64.png?modified=8e4859ba"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/769/769143-32.png?modified=988b6ce8",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/769/769143-64.png?modified=988b6ce8"
       },
       "compat": [
         {
@@ -22398,6 +22454,34 @@
       "badges": []
     },
     {
+      "id": "quick-keys@pandincus",
+      "slug": "quick-keys-tag-move-mark",
+      "name": "Quick Keys: Tag, Move, Mark",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990648-32.png?modified=e61df94e",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990648-64.png?modified=e61df94e"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "0.2.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056448/quick_keys_tag_move_mark-0.2.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.2.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056448/quick_keys_tag_move_mark-0.2.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "quick-meeting-invite@local",
       "slug": "quick-meeting-invite",
       "name": "Quick Calendar & Meeting Invite",
@@ -24501,18 +24585,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "2.4.0",
+          "extVersion": "2.4.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053539/schnelltextleiste-2.4.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056688/schnelltextleiste-2.4.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "2.4.0",
+          "extVersion": "2.4.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053539/schnelltextleiste-2.4.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056688/schnelltextleiste-2.4.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -25261,6 +25345,34 @@
       "badges": []
     },
     {
+      "id": "share@getsealedmail.com",
+      "slug": "sealed-email",
+      "name": "Sealed Email",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990716-32.png?modified=be534173",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990716-64.png?modified=be534173"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "0.1.4",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056536/sealed_email-0.1.4-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.1.4",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056536/sealed_email-0.1.4-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "shimbilmax@gmail.com",
       "slug": "magic-mail",
       "name": "Magic Mail",
@@ -25799,18 +25911,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "4.3.2",
+          "extVersion": "4.3.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1045131/ai-4.3.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056659/ai-4.3.3-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.3.2",
+          "extVersion": "4.3.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1045131/ai-4.3.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056659/ai-4.3.3-tb.xpi?src="
         }
       ],
       "badges": []
@@ -26207,18 +26319,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "0.5.12",
+          "extVersion": "0.5.13",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055945/spamdata-0.5.12-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056428/spamdata-0.5.13-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.5.12",
+          "extVersion": "0.5.13",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055945/spamdata-0.5.12-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056428/spamdata-0.5.13-tb.xpi?src="
         }
       ],
       "badges": []
@@ -30346,18 +30458,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "4.0.3",
+          "extVersion": "4.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1049552/torpedo_tooltip_powered_phishing_email_detection-4.0.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056435/torpedo_tooltip_powered_phishing_email_detection-4.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.0.3",
+          "extVersion": "4.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1049552/torpedo_tooltip_powered_phishing_email_detection-4.0.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056435/torpedo_tooltip_powered_phishing_email_detection-4.1-tb.xpi?src="
         }
       ],
       "badges": []
