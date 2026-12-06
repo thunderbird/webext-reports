@@ -1,5 +1,5 @@
 {
-  "generated": 1796505868672,
+  "generated": 1796592234914,
   "supported_versions": [
     91,
     102,
@@ -4948,8 +4948,8 @@
       "slug": "alberich-mail-companion",
       "name": "Alberich Mail Companion",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989943-32.png?modified=c813377c",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989943-64.png?modified=c813377c"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989943-32.png?modified=8388456f",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989943-64.png?modified=8388456f"
       },
       "compat": [
         {
@@ -11195,8 +11195,8 @@
       "slug": "emoji-sav",
       "name": "Emoji",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/988/988175-32.png?modified=1f471201",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/988/988175-64.png?modified=1f471201"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/988/988175-32.png?modified=732f2aed",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/988/988175-64.png?modified=732f2aed"
       },
       "compat": [
         {
@@ -14999,18 +14999,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.0.4",
+          "extVersion": "1.0.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056700/image_compressor-1.0.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056720/image_compressor-1.0.5-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.4",
+          "extVersion": "1.0.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056700/image_compressor-1.0.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056720/image_compressor-1.0.5-tb.xpi?src="
         }
       ],
       "badges": []
@@ -15833,7 +15833,11 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "3.1.3",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1050500/sender_frequency-3.1.3-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -15886,18 +15890,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "2.10.5",
+          "extVersion": "2.10.6",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055611/jpg_attacher_shrink_optimize_edit_draw_images-2.10.5-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056730/jpg_attacher_paste_optimize_shrink_edit_images-2.10.6-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "2.10.5",
+          "extVersion": "2.10.6",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055611/jpg_attacher_shrink_optimize_edit_draw_images-2.10.5-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056730/jpg_attacher_paste_optimize_shrink_edit_images-2.10.6-tb.xpi?src="
         }
       ],
       "badges": []
@@ -16018,18 +16022,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "6.7",
+          "extVersion": "6.8",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1052160/multi_attachment_saver-6.7-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056713/multi_attachment_saver-6.8-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "6.7",
+          "extVersion": "6.8",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1052160/multi_attachment_saver-6.7-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056713/multi_attachment_saver-6.8-tb.xpi?src="
         }
       ],
       "badges": []
@@ -17701,18 +17705,18 @@
         {
           "appVersion": "161",
           "type": "release",
-          "extVersion": "1.1.1",
+          "extVersion": "1.1.2",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055570/mail_note_copy-1.1.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056711/mail_note_copy-1.1.2-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.1.1",
+          "extVersion": "1.1.2",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055570/mail_note_copy-1.1.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056711/mail_note_copy-1.1.2-tb.xpi?src="
         }
       ],
       "badges": []
@@ -19656,7 +19660,11 @@
       "compat": [
         {
           "appVersion": "161",
-          "type": "release"
+          "type": "release",
+          "extVersion": "2.4.4",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1037413/message_header_toolbar_customize-2.4.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -28991,6 +28999,34 @@
       "badges": []
     },
     {
+      "id": "thunderbird@copy.top",
+      "slug": "copytop",
+      "name": "copy.top",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990766-32.png?modified=131d30bd",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990766-64.png?modified=131d30bd"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056728/copytop-1.0.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056728/copytop-1.0.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "thunderbird@hutsky.net",
       "slug": "sum-it-up",
       "name": "Sum it up",
@@ -30798,6 +30834,34 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1019056/tulpe-1.4-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "tv-inquiry-checklist@santaclaritatvmounting.com",
+      "slug": "tv-mounting-inquiry-checklist",
+      "name": "TV Mounting Inquiry Checklist",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png"
+      },
+      "compat": [
+        {
+          "appVersion": "161",
+          "type": "release",
+          "extVersion": "0.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056729/tv_mounting_inquiry_checklist-0.1.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056729/tv_mounting_inquiry_checklist-0.1.0-tb.xpi?src="
         }
       ],
       "badges": []
