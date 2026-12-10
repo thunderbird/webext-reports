@@ -1,5 +1,5 @@
 {
-  "generated": 1796851949329,
+  "generated": 1796937982943,
   "supported_versions": [
     91,
     102,
@@ -13589,15 +13589,19 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "162.0",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056843/exquilla_for_exchange-162.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "161.0",
+          "extVersion": "162.0",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055583/exquilla_for_exchange-161.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056843/exquilla_for_exchange-162.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -15730,18 +15734,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.2.0",
+          "extVersion": "0.5.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055087/gabby-0.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056714/gabby-0.5.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.2.0",
+          "extVersion": "0.5.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055087/gabby-0.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056714/gabby-0.5.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -18457,11 +18461,19 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "1.3.0",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1042911/icanban_kanban_with_ical-1.3.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
-          "type": "current-esr"
+          "type": "current-esr",
+          "extVersion": "1.3.0",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1042911/icanban_kanban_with_ical-1.3.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -24452,15 +24464,19 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "1.6.2",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056842/eule_fur_exchange-1.6.2-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.6.1",
+          "extVersion": "1.6.2",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055582/eule_fur_exchange-1.6.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056842/eule_fur_exchange-1.6.2-tb.xpi?src="
         }
       ],
       "badges": []
@@ -24694,12 +24710,12 @@
       "slug": "pdf-schutz-hbj-software",
       "name": "PDF-Schutz (HBJ Software)",
       "icons": {
-        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
-        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
-        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
-        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
-        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
-        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/alerts-32.png",
+        "48": "https://addons.thunderbird.net/static/img/addon-icons/alerts-48.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/alerts-64.png",
+        "128": "https://addons.thunderbird.net/static/img/addon-icons/alerts-128.png",
+        "256": "https://addons.thunderbird.net/static/img/addon-icons/alerts-256.png",
+        "512": "https://addons.thunderbird.net/static/img/addon-icons/alerts-512.png"
       },
       "compat": [
         {
@@ -26417,18 +26433,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "6.15.1",
+          "extVersion": "6.16.1",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055911/quickfilters-6.15.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057060/quickfilters-6.16.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "6.15.1",
+          "extVersion": "6.16.1",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055911/quickfilters-6.15.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057060/quickfilters-6.16.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -29220,18 +29236,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "10.8.0",
+          "extVersion": "10.8.2",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055938/send_later-10.8.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057142/send_later-10.8.2-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "10.8.0",
+          "extVersion": "10.8.2",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055938/send_later-10.8.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057142/send_later-10.8.2-tb.xpi?src="
         }
       ],
       "badges": []
@@ -30547,18 +30563,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "4.2.0",
+          "extVersion": "4.3.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056643/addon-4.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056735/addon-4.3.3-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.2.0",
+          "extVersion": "4.3.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056643/addon-4.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056735/addon-4.3.3-tb.xpi?src="
         }
       ],
       "badges": []
@@ -36589,15 +36605,19 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "2.23",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057055/warnattachment-2.23-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "2.22",
+          "extVersion": "2.23",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054625/warnattachment-2.22-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057055/warnattachment-2.23-tb.xpi?src="
         }
       ],
       "badges": []
