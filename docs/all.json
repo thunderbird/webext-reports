@@ -1,5 +1,5 @@
 {
-  "generated": 1797110966721,
+  "generated": 1797197290788,
   "supported_versions": [
     91,
     102,
@@ -15546,18 +15546,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.5.4",
+          "extVersion": "1.5.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056756/freecorrector_french_english_grammar_checker-1.5.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057274/freecorrector_french_english_grammar_checker-1.5.5-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.5.4",
+          "extVersion": "1.5.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056756/freecorrector_french_english_grammar_checker-1.5.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057274/freecorrector_french_english_grammar_checker-1.5.5-tb.xpi?src="
         }
       ],
       "badges": []
@@ -19245,7 +19245,11 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "3.13",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055722/lightning_calendar_tabs-3.13-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -24737,6 +24741,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1025178/paste_code-0.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "paymos-payments@paymos.io",
+      "slug": "paymos-crypto-payments",
+      "name": "Paymos Crypto Payments",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
+        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
+        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
+        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057261/paymos_crypto_payments-1.0.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057261/paymos_crypto_payments-1.0.0-tb.xpi?src="
         }
       ],
       "badges": []
