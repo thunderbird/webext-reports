@@ -1,5 +1,5 @@
 {
-  "generated": 1797197290788,
+  "generated": 1797283904997,
   "supported_versions": [
     91,
     102,
@@ -338,18 +338,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "3.7.0",
+          "extVersion": "3.7.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057253/pedantic_pdf_picture_packer-3.7.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057296/pedantic_pdf_picture_packer-3.7.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.7.0",
+          "extVersion": "3.7.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057253/pedantic_pdf_picture_packer-3.7.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057296/pedantic_pdf_picture_packer-3.7.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -1901,6 +1901,38 @@
       "badges": []
     },
     {
+      "id": "{947df147-0c1f-4ff8-9c0a-c03e21586841}",
+      "slug": "signature-manager",
+      "name": "Signature Manager",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990825-32.png?modified=41eff001",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990825-48.png?modified=41eff001",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990825-64.png?modified=41eff001",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990825-128.png?modified=41eff001",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990825-256.png?modified=41eff001",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990825-512.png?modified=41eff001"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057370/signature_manager-1.0.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057370/signature_manager-1.0.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "{957509b1-217a-46c7-b08b-f67d08d53883}",
       "slug": "subswitch",
       "name": "SubSwitch",
@@ -2198,10 +2230,10 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.1",
+          "extVersion": "2.2.4.1",
           "isWebExtension": true,
-          "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1023438/selectall_button-1.1-tb.xpi?src="
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054556/selectall_button-2.2.4.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -2957,18 +2989,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.0.15",
+          "extVersion": "1.0.16",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057242/syllivell-1.0.15-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057289/syllivell-1.0.16-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.15",
+          "extVersion": "1.0.16",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057242/syllivell-1.0.15-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057289/syllivell-1.0.16-tb.xpi?src="
         }
       ],
       "badges": []
@@ -8458,7 +8490,11 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "2.6.10",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1046231/calendarproject_tools_gantt_year_view_planner-2.6.10-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -11742,18 +11778,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "6.4.0",
+          "extVersion": "6.4.1",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053810/dkim_verifier-6.4.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057279/dkim_verifier-6.4.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "6.4.0",
+          "extVersion": "6.4.1",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053810/dkim_verifier-6.4.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057279/dkim_verifier-6.4.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -12150,18 +12186,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.6.0",
+          "extVersion": "1.6.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056445/duplicate_email_remover-1.6.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057371/duplicate_email_remover-1.6.3-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.6.0",
+          "extVersion": "1.6.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056445/duplicate_email_remover-1.6.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057371/duplicate_email_remover-1.6.3-tb.xpi?src="
         }
       ],
       "badges": []
@@ -13597,7 +13633,11 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "4.9.58",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053649/expression_power_messagecalendar_search_ng-4.9.58-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -14770,18 +14810,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "6.3.3",
+          "extVersion": "6.3.4",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056237/filtaquilla-6.3.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057284/filtaquilla-6.3.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "6.3.3",
+          "extVersion": "6.3.4",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056237/filtaquilla-6.3.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057284/filtaquilla-6.3.4-tb.xpi?src="
         }
       ],
       "badges": []
@@ -16909,7 +16949,11 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "2.5.4",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051215/header_tools_lite-2.5.4-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -17418,7 +17462,11 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "3.4.12",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044866/attachment_viewer_view_in_a_tab_slideshow-3.4.12-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -18370,18 +18418,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "2.10.6",
+          "extVersion": "2.10.7",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056730/jpg_attacher_paste_optimize_shrink_edit_images-2.10.6-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057375/jpg_attacher_paste_optimize_shrink_edit_images-2.10.7-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "2.10.6",
+          "extVersion": "2.10.7",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056730/jpg_attacher_paste_optimize_shrink_edit_images-2.10.6-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057375/jpg_attacher_paste_optimize_shrink_edit_images-2.10.7-tb.xpi?src="
         }
       ],
       "badges": []
@@ -23456,7 +23504,11 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "5.2.10",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051299/nostalgy_emails_verwalten_suchen_archivieren-5.2.10-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -24857,18 +24909,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.7.0",
+          "extVersion": "0.7.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054962/pecbird-0.7.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057372/pecbird-0.7.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.7.0",
+          "extVersion": "0.7.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054962/pecbird-0.7.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057372/pecbird-0.7.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -28877,18 +28929,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "3.0.3",
+          "extVersion": "3.0.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057218/seal-3.0.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057287/seal-3.0.5-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.0.3",
+          "extVersion": "3.0.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057218/seal-3.0.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057287/seal-3.0.5-tb.xpi?src="
         }
       ],
       "badges": []
@@ -32691,18 +32743,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.7.0",
+          "extVersion": "0.8.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057217/texbird-0.7.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057297/texbird-0.8.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.7.0",
+          "extVersion": "0.8.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057217/texbird-0.7.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057297/texbird-0.8.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -37403,12 +37455,12 @@
       "slug": "winmail-unpack",
       "name": "Winmail Unpack: open winmail.dat files",
       "icons": {
-        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
-        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
-        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
-        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
-        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
-        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990413-32.png?modified=1419887c",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990413-48.png?modified=1419887c",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990413-64.png?modified=1419887c",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990413-128.png?modified=1419887c",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990413-256.png?modified=1419887c",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990413-512.png?modified=1419887c"
       },
       "compat": [
         {
@@ -37629,7 +37681,11 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "4.10.31",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051267/xnote-4.10.31-tb.xpi?src="
         },
         {
           "appVersion": "153",
