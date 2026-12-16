@@ -1,5 +1,5 @@
 {
-  "generated": 1797370396259,
+  "generated": 1797456464127,
   "supported_versions": [
     91,
     102,
@@ -2386,12 +2386,12 @@
       "slug": "flash-response",
       "name": "Flash Response",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-32.png?modified=1796898862",
-        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-48.png?modified=1796898862",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-64.png?modified=1796898862",
-        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-128.png?modified=1796898862",
-        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-256.png?modified=1796898862",
-        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-512.png?modified=1796898862"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-32.png?modified=a0c2863c",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-48.png?modified=a0c2863c",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-64.png?modified=a0c2863c",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-128.png?modified=a0c2863c",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-256.png?modified=a0c2863c",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990797-512.png?modified=a0c2863c"
       },
       "compat": [
         {
@@ -28042,6 +28042,38 @@
       "badges": []
     },
     {
+      "id": "reservations@hotelplage74.fr",
+      "slug": "maitresuite",
+      "name": "MaitreSuite MailSync",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
+        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
+        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
+        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "0.3.5",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057255/maitresuite_mailsync-0.3.5-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.3.5",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057255/maitresuite_mailsync-0.3.5-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "ResizeTbWidth@Sungho.Hwang",
       "slug": "resizetbwidth",
       "name": "ResizeTbWidth",
@@ -32247,6 +32279,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056645/ai_mail_auto_for_thunderbird-1.2.8-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "tb-apple-reminders@akad-kommunal.de",
+      "slug": "send-to-apple-reminders-macos",
+      "name": "Send to Apple Reminders (macOS)",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990821-32.png?modified=485f0991",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990821-48.png?modified=485f0991",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990821-64.png?modified=485f0991",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990821-128.png?modified=485f0991",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990821-256.png?modified=485f0991",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990821-512.png?modified=485f0991"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.9.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057276/apple_reminders_fur_thunderbird_macos-1.9.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.9.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057276/apple_reminders_fur_thunderbird_macos-1.9.0-tb.xpi?src="
         }
       ],
       "badges": []
