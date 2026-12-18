@@ -1,5 +1,5 @@
 {
-  "generated": 1797542673513,
+  "generated": 1797629388247,
   "supported_versions": [
     91,
     102,
@@ -338,18 +338,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "3.7.1",
+          "extVersion": "3.8.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057296/pedantic_pdf_picture_packer-3.7.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057540/pedantic_pdf_picture_packer-3.8.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.7.1",
+          "extVersion": "3.8.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057296/pedantic_pdf_picture_packer-3.7.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057540/pedantic_pdf_picture_packer-3.8.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -1641,6 +1641,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1036936/bulkdelete-1.1.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "{7d6a17a3-e824-4d3b-90d4-1552ddf67054}",
+      "slug": "mail-to-zammad",
+      "name": "Mail to Zammad",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
+        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
+        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
+        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "2.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057415/mail_to_zammad-2.1.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "2.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057415/mail_to_zammad-2.1.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -3157,6 +3189,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1045150/ostatnio_zaznaczona_wiadomosc-2.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "{f4ec626f-ad05-4805-9483-90b41253a6b5}",
+      "slug": "received-by-date",
+      "name": "Received by Date",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990852-32.png?modified=b51d3d14",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990852-48.png?modified=b51d3d14",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990852-64.png?modified=b51d3d14",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990852-128.png?modified=b51d3d14",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990852-256.png?modified=b51d3d14",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990852-512.png?modified=b51d3d14"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.2.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057544/addon-1.2.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.2.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057544/addon-1.2.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -6396,12 +6460,12 @@
       "slug": "att-hub",
       "name": "Att-Hub — Attachment Viewer & Manager: PDF, Image",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-32.png?modified=782fe6b6",
-        "48": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-48.png?modified=782fe6b6",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-64.png?modified=782fe6b6",
-        "128": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-128.png?modified=782fe6b6",
-        "256": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-256.png?modified=782fe6b6",
-        "512": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-512.png?modified=782fe6b6"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-32.png?modified=383ffb8a",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-48.png?modified=383ffb8a",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-64.png?modified=383ffb8a",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-128.png?modified=383ffb8a",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-256.png?modified=383ffb8a",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-512.png?modified=383ffb8a"
       },
       "compat": [
         {
@@ -12459,6 +12523,38 @@
       "badges": []
     },
     {
+      "id": "easyicloudcalendar@nehe.me",
+      "slug": "nehe-easy-icloud-calendar",
+      "name": "NeHe Easy iCloud Calendar",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990846-32.png?modified=0dda2c90",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990846-48.png?modified=0dda2c90",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990846-64.png?modified=0dda2c90",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990846-128.png?modified=0dda2c90",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990846-256.png?modified=0dda2c90",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990846-512.png?modified=0dda2c90"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "0.4.0",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057531/nehe_easy_icloud_calendar-0.4.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.4.0",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057531/nehe_easy_icloud_calendar-0.4.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "easymergemaker@takep-work.github.io",
       "slug": "easymergemaker",
       "name": "Easy Merge Maker",
@@ -14726,6 +14822,38 @@
         {
           "appVersion": "153",
           "type": "current-esr"
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "file-by-tag@shurbevski",
+      "slug": "file-by-tag",
+      "name": "File by Tag",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
+        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
+        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
+        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.4.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057412/file_by_tag-1.4.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.4.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057412/file_by_tag-1.4.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -20774,6 +20902,38 @@
       "badges": []
     },
     {
+      "id": "mail-reminders@local.addon",
+      "slug": "mail-reminders",
+      "name": "Mail Reminders",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990242-32.png?modified=deedb722",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990242-48.png?modified=deedb722",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990242-64.png?modified=deedb722",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990242-128.png?modified=deedb722",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990242-256.png?modified=deedb722",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990242-512.png?modified=deedb722"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.6.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057519/mail_reminders-1.6.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.6.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057519/mail_reminders-1.6.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "mail-search@findby.net",
       "slug": "mail-search-for-thunderbird",
       "name": "Mail Search for Thunderbird",
@@ -22856,7 +23016,7 @@
     {
       "id": "moreless@moreless.app",
       "slug": "more-less",
-      "name": "More/Less",
+      "name": "More/Less: Write Structured Emails",
       "icons": {
         "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990563-32.png?modified=9e7a8e41",
         "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990563-48.png?modified=9e7a8e41",
@@ -22869,18 +23029,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "3.2.3",
+          "extVersion": "3.2.6",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056045/moreless-3.2.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057560/moreless-3.2.6-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.2.3",
+          "extVersion": "3.2.6",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056045/moreless-3.2.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057560/moreless-3.2.6-tb.xpi?src="
         }
       ],
       "badges": []
@@ -23229,6 +23389,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1040215/new_message_folder_navigation-1.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "neoinbox@freakified.dev",
+      "slug": "neoinbox",
+      "name": "NeoInbox",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990375-32.png?modified=d6c983a6",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990375-48.png?modified=d6c983a6",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990375-64.png?modified=d6c983a6",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990375-128.png?modified=d6c983a6",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990375-256.png?modified=d6c983a6",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990375-512.png?modified=d6c983a6"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.1.2",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057420/neoinbox-1.1.2-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.1.2",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057420/neoinbox-1.1.2-tb.xpi?src="
         }
       ],
       "badges": []
@@ -31075,18 +31267,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "4.3.5",
+          "extVersion": "4.3.6",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057266/addon-4.3.5-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057543/addon-4.3.6-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.3.5",
+          "extVersion": "4.3.6",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057266/addon-4.3.5-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057543/addon-4.3.6-tb.xpi?src="
         }
       ],
       "badges": []
@@ -32382,7 +32574,7 @@
     {
       "id": "tb-ai-mail@pohoda.jp",
       "slug": "ai-mail-auto-for-thunderbird",
-      "name": "AI Mail Auto for Thunderbird",
+      "name": "誤送信防止 日本語検索 AI返信下書き AI Mail Auto",
       "icons": {
         "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990666-32.png?modified=222afb28",
         "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990666-48.png?modified=222afb28",
@@ -38270,6 +38462,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057026/zevyra_morgan_image-1.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "zimbra-soap-connector@rem7474.github.io",
+      "slug": "zimbra-soap-connector",
+      "name": "Zimbra SOAP Connector",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990779-32.png?modified=ad5ec338",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990779-48.png?modified=ad5ec338",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990779-64.png?modified=ad5ec338",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990779-128.png?modified=ad5ec338",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990779-256.png?modified=ad5ec338",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990779-512.png?modified=ad5ec338"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.0.2",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057421/zimbra_soap_connector-1.0.2-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.2",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057421/zimbra_soap_connector-1.0.2-tb.xpi?src="
         }
       ],
       "badges": []
