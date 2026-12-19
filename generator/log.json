@@ -1435,7 +1435,6 @@
     "987979-attachmentcount@mozdev.org-attachmentcount",
     "987980-{5ce3f3ea-38fc-11eb-adc1-0242ac120002}-mentions",
     "987984-admin@justreport.it-just-report-it",
-    "987986-selectprevondelete@mistralconsulting.com-select-prev-on-delete",
     "987987-toggleHTML@dillinger-toggle-html",
     "987988-toggleInline@dillinger-toggle-inline",
     "987989-toggleSummary@dillinger-toggle-summary",
@@ -2430,6 +2429,7 @@
     "990850-magic-todo@webspl.com-magic-todo",
     "990851-decibel-helper@horngun-decibel-helper-horngun",
     "990852-{f4ec626f-ad05-4805-9483-90b41253a6b5}-received-by-date",
+    "990862-tb-unread@drsjb80.github.io-unread-menu-bar",
     "9956-tonequilla@mesquilla.com-tonequilla",
     "9995-emailcrawler@torge.kummerow-email-address-crawler"
 ]
