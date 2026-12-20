@@ -1,5 +1,5 @@
 {
-  "generated": 1797715566944,
+  "generated": 1797802111044,
   "supported_versions": [
     91,
     102,
@@ -6460,12 +6460,12 @@
       "slug": "att-hub",
       "name": "Att-Hub — Attachment Viewer & Manager: PDF, Image",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-32.png?modified=383ffb8a",
-        "48": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-48.png?modified=383ffb8a",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-64.png?modified=383ffb8a",
-        "128": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-128.png?modified=383ffb8a",
-        "256": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-256.png?modified=383ffb8a",
-        "512": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-512.png?modified=383ffb8a"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-32.png?modified=410b3c89",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-48.png?modified=410b3c89",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-64.png?modified=410b3c89",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-128.png?modified=410b3c89",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-256.png?modified=410b3c89",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-512.png?modified=410b3c89"
       },
       "compat": [
         {
@@ -12525,7 +12525,7 @@
     {
       "id": "easyicloudcalendar@nehe.me",
       "slug": "nehe-easy-icloud-calendar",
-      "name": "NeHe Easy iCloud Calendar",
+      "name": "NeHe's Easy iCloud Calendar",
       "icons": {
         "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990846-32.png?modified=0dda2c90",
         "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990846-48.png?modified=0dda2c90",
@@ -13922,18 +13922,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.1.1",
+          "extVersion": "1.2.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056661/emojery-1.1.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057592/emojery-1.2.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.1.1",
+          "extVersion": "1.2.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056661/emojery-1.1.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057592/emojery-1.2.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -21473,6 +21473,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1031426/mailmindr-1.7.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "mailmingo@khasky.github.io",
+      "slug": "mailmingo",
+      "name": "Mailmingo",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990868-32.png?modified=1a78bf7a",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990868-48.png?modified=1a78bf7a",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990868-64.png?modified=1a78bf7a",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990868-128.png?modified=1a78bf7a",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990868-256.png?modified=1a78bf7a",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990868-512.png?modified=1a78bf7a"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "0.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057589/mailmingo-0.1.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057589/mailmingo-0.1.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -31251,18 +31283,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "4.3.6",
+          "extVersion": "4.3.7",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057543/addon-4.3.6-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057586/addon-4.3.7-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "4.3.6",
+          "extVersion": "4.3.7",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057543/addon-4.3.6-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057586/addon-4.3.7-tb.xpi?src="
         }
       ],
       "badges": []
@@ -32723,18 +32755,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.2.1",
+          "extVersion": "1.4.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057578/unread_menu_bar-1.2.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057598/unread_menu_bar-1.4.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.2.1",
+          "extVersion": "1.4.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057578/unread_menu_bar-1.2.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057598/unread_menu_bar-1.4.0-tb.xpi?src="
         }
       ],
       "badges": []
