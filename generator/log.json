@@ -1533,7 +1533,7 @@
     "988281-regimail@regify.com-regimail",
     "988282-catchallbird@jabb0-catchall-bird",
     "988288-thunderbird@sms77.io-sms77",
-    "988289-keepassxc-mail@kkapsner.de-keepassxc-mail",
+    "988289-keepassxc-mail@kkapsner.de-keepassxc-mail-legacy",
     "988290-sendandarchive@filippodebortoli-send-then-archive",
     "988291-webext-zivver-thunderbird@n04m.nl-zivver-thunderbird",
     "988292-CustomCSS@GrantEdwards.github.io-customcss",
@@ -2128,7 +2128,6 @@
     "989895-m365-reactions@jamesmorgan.local-m365-reactions-for-thunderbird",
     "989899-entra-bridge@linux-entra-bridge.tb-linux-entra-bridge",
     "989916-duplicate-email-remover@ljsch.local-duplicate-email-remover",
-    "989933-thunderbird@transfernow.net-transfernow",
     "989942-grusspilot@grusspilot.gofxm.de-grußpilot",
     "989943-alberich-mail@alberich.pro-alberich-mail-companion",
     "989947-mc4gd-tb@mtfkarukera.dev-magic-clipper-4-google-drive",
@@ -2431,6 +2430,8 @@
     "990852-{f4ec626f-ad05-4805-9483-90b41253a6b5}-received-by-date",
     "990862-tb-unread@drsjb80.github.io-unread-menu-bar",
     "990868-mailmingo@khasky.github.io-mailmingo",
+    "990878-thunderblaze@thunderblaze.local-thunderblaze",
+    "990879-schreibhilfe@raymundmedia.de-ki-textunterstützung",
     "9956-tonequilla@mesquilla.com-tonequilla",
     "9995-emailcrawler@torge.kummerow-email-address-crawler"
 ]
