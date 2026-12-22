@@ -1,5 +1,5 @@
 {
-  "generated": 1797888481274,
+  "generated": 1797974850674,
   "supported_versions": [
     91,
     102,
@@ -338,18 +338,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "3.8.1",
+          "extVersion": "3.9.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057574/pedantic_pdf_picture_packer-3.8.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057654/pedantic_pdf_picture_packer-3.9.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.8.1",
+          "extVersion": "3.9.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057574/pedantic_pdf_picture_packer-3.8.1-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057654/pedantic_pdf_picture_packer-3.9.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -2294,10 +2294,10 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.6.9",
+          "extVersion": "0.6.6",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054189/remove_duplicate_messages-0.6.9-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1046495/remove_duplicate_messages-0.6.6-tb.xpi?src="
         },
         {
           "appVersion": "153",
@@ -6087,18 +6087,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "12.3.2",
+          "extVersion": "12.4.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1046958/antidote_connector_for_thunderbird-12.3.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057299/antidote_connector_for_thunderbird-12.4.3-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "12.3.2",
+          "extVersion": "12.4.3",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1046958/antidote_connector_for_thunderbird-12.3.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057299/antidote_connector_for_thunderbird-12.4.3-tb.xpi?src="
         }
       ],
       "badges": []
@@ -6458,7 +6458,7 @@
     {
       "id": "att-hub@thrilldroid",
       "slug": "att-hub",
-      "name": "Att-Hub — Attachment Viewer & Manager: PDF, Image",
+      "name": "Att-Hub Manager, Viewer, Editor: PDF, Images, etc.",
       "icons": {
         "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-32.png?modified=410b3c89",
         "48": "https://addons.thunderbird.net/user-media/addon_icons/989/989482-48.png?modified=410b3c89",
@@ -23477,18 +23477,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.8.9",
+          "extVersion": "0.9.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1047125/nestorai-0.8.9-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057651/nestorai-0.9.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.8.9",
+          "extVersion": "0.9.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1047125/nestorai-0.8.9-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057651/nestorai-0.9.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -31948,12 +31948,12 @@
       "slug": "reply-with-subaddress",
       "name": "Reply with subaddress",
       "icons": {
-        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
-        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
-        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
-        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
-        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
-        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/988/988330-32.png?modified=ea3d44a3",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/988/988330-48.png?modified=ea3d44a3",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/988/988330-64.png?modified=ea3d44a3",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/988/988330-128.png?modified=ea3d44a3",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/988/988330-256.png?modified=ea3d44a3",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/988/988330-512.png?modified=ea3d44a3"
       },
       "compat": [
         {
@@ -34746,18 +34746,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.0.2",
+          "extVersion": "1.2.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051963/writemail_for_thunderbird-1.0.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057625/writemail_for_thunderbird-1.2.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.2",
+          "extVersion": "1.2.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1051963/writemail_for_thunderbird-1.0.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057625/writemail_for_thunderbird-1.2.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -38162,18 +38162,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.0.2",
+          "extVersion": "1.1.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054976/winmail_unpack_open_winmaildat_files-1.0.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057377/winmail_unpack_open_winmaildat_files-1.1.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.2",
+          "extVersion": "1.1.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1054976/winmail_unpack_open_winmaildat_files-1.0.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057377/winmail_unpack_open_winmaildat_files-1.1.0-tb.xpi?src="
         }
       ],
       "badges": []
