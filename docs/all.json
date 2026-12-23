@@ -1,5 +1,5 @@
 {
-  "generated": 1797974850674,
+  "generated": 1798061260162,
   "supported_versions": [
     91,
     102,
@@ -338,18 +338,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "3.9.0",
+          "extVersion": "4.1.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057654/pedantic_pdf_picture_packer-3.9.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057685/pedantic_pdf_picture_packer-4.1.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.9.0",
+          "extVersion": "4.1.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057654/pedantic_pdf_picture_packer-3.9.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057685/pedantic_pdf_picture_packer-4.1.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -12207,29 +12207,29 @@
       "slug": "thematic",
       "name": "Thematic",
       "icons": {
-        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
-        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
-        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
-        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
-        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
-        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/988/988064-32.png?modified=cbae9acf",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/988/988064-48.png?modified=cbae9acf",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/988/988064-64.png?modified=cbae9acf",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/988/988064-128.png?modified=cbae9acf",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/988/988064-256.png?modified=cbae9acf",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/988/988064-512.png?modified=cbae9acf"
       },
       "compat": [
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "7.0.2",
+          "extVersion": "7.0.14",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1018612/thematic-7.0.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057694/thematic-7.0.14-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "7.0.2",
+          "extVersion": "7.0.14",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1018612/thematic-7.0.2-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057694/thematic-7.0.14-tb.xpi?src="
         }
       ],
       "badges": []
@@ -12346,18 +12346,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.6.3",
+          "extVersion": "1.6.7",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057371/duplicate_email_remover-1.6.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057585/duplicate_email_remover-1.6.7-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.6.3",
+          "extVersion": "1.6.7",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057371/duplicate_email_remover-1.6.3-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057585/duplicate_email_remover-1.6.7-tb.xpi?src="
         }
       ],
       "badges": []
@@ -19326,18 +19326,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.2.0",
+          "extVersion": "0.3.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056419/label_chips_for_gmail-0.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057508/label_chips_for_gmail-0.3.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.2.0",
+          "extVersion": "0.3.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056419/label_chips_for_gmail-0.2.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057508/label_chips_for_gmail-0.3.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -20185,15 +20185,19 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "8.0",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057686/lookout_fix_version-8.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "7.5",
+          "extVersion": "8.0",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055858/lookout_fix_version-7.5-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057686/lookout_fix_version-8.0-tb.xpi?src="
         }
       ],
       "alternatives": [
@@ -20949,18 +20953,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.0.6",
+          "extVersion": "1.0.7",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057525/mail_search_for_thunderbird-1.0.6-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057698/mail_search_for_thunderbird-1.0.7-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.0.6",
+          "extVersion": "1.0.7",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057525/mail_search_for_thunderbird-1.0.6-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057698/mail_search_for_thunderbird-1.0.7-tb.xpi?src="
         }
       ],
       "badges": []
@@ -26545,18 +26549,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.15.0",
+          "extVersion": "0.16.0",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056330/qnote-0.15.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057390/qnote-0.16.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.15.0",
+          "extVersion": "0.16.0",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056330/qnote-0.15.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057390/qnote-0.16.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -29389,18 +29393,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "3.0.5",
+          "extVersion": "3.0.6",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057287/seal-3.0.5-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057687/seal-3.0.6-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "3.0.5",
+          "extVersion": "3.0.6",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057287/seal-3.0.5-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057687/seal-3.0.6-tb.xpi?src="
         }
       ],
       "badges": []
@@ -31063,18 +31067,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.2.4",
+          "extVersion": "1.2.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055573/snooze_remind_me_later-1.2.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057701/snooze_remind_me_later-1.2.5-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.2.4",
+          "extVersion": "1.2.5",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1055573/snooze_remind_me_later-1.2.4-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057701/snooze_remind_me_later-1.2.5-tb.xpi?src="
         }
       ],
       "badges": []
@@ -34699,6 +34703,38 @@
       "badges": []
     },
     {
+      "id": "thunderbird@transfernow.net",
+      "slug": "transfernow",
+      "name": "TransferNow",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/989/989933-32.png?modified=efafc209",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/989/989933-48.png?modified=efafc209",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/989/989933-64.png?modified=efafc209",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/989/989933-128.png?modified=efafc209",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/989/989933-256.png?modified=efafc209",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/989/989933-512.png?modified=efafc209"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.0.4",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057282/transfernow-1.0.4.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.4",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057282/transfernow-1.0.4.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "thunderbird@webflowpartners.com",
       "slug": "email-address-extractor-to-csv",
       "name": "Email Address Extractor to CSV",
@@ -38087,12 +38123,12 @@
       "slug": "winmail-dat-opener",
       "name": "Winmail.dat Opener",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-32.png?modified=1796917432",
-        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-48.png?modified=1796917432",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-64.png?modified=1796917432",
-        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-128.png?modified=1796917432",
-        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-256.png?modified=1796917432",
-        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-512.png?modified=1796917432"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-32.png?modified=1798052849",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-48.png?modified=1798052849",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-64.png?modified=1798052849",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-128.png?modified=1798052849",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-256.png?modified=1798052849",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-512.png?modified=1798052849"
       },
       "compat": [
         {
