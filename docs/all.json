@@ -1,5 +1,5 @@
 {
-  "generated": 1798147631458,
+  "generated": 1798234062380,
   "supported_versions": [
     91,
     102,
@@ -7112,6 +7112,38 @@
       "badges": []
     },
     {
+      "id": "auto-subject-from-attachment@daxiong-addons",
+      "slug": "auto-subject-from-attachment",
+      "name": "Auto Subject from Attachment",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
+        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
+        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
+        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.2.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057730/auto_subject_from_attachment-1.2.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.2.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057730/auto_subject_from_attachment-1.2.1-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "AutoAddressCleaner-T@Toshi_",
       "slug": "auto-address-cleaner-t",
       "name": "Auto Address Cleaner",
@@ -9798,15 +9830,19 @@
       "compat": [
         {
           "appVersion": "162",
-          "type": "release"
+          "type": "release",
+          "extVersion": "0.16.6",
+          "isWebExtension": true,
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057516/tiedragon_ai_bridge_for_thunderbird-0.16.6-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.16.5",
+          "extVersion": "0.16.6",
           "isWebExtension": true,
           "isExperiment": true,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1056663/tiedragon_ai_bridge_for_thunderbird-0.16.5-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057516/tiedragon_ai_bridge_for_thunderbird-0.16.6-tb.xpi?src="
         }
       ],
       "badges": []
@@ -11778,18 +11814,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.3.1",
+          "extVersion": "0.4.2",
           "isWebExtension": true,
-          "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053626/directorium_exchange_gal_contacts-0.3.1-tb.xpi?src="
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057520/directorium_exchange_gal_contacts-0.4.2-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.3.1",
+          "extVersion": "0.4.2",
           "isWebExtension": true,
-          "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1053626/directorium_exchange_gal_contacts-0.3.1-tb.xpi?src="
+          "isExperiment": true,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057520/directorium_exchange_gal_contacts-0.4.2-tb.xpi?src="
         }
       ],
       "badges": []
@@ -14190,6 +14226,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1047420/favorite_folders-1.5.2-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "feedback@rewuu.com",
+      "slug": "rewuu-feedback-forms",
+      "name": "Rewuu Feedback Forms",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
+        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
+        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
+        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057744/rewuu_feedback_forms-1.0.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057744/rewuu_feedback_forms-1.0.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -17699,6 +17767,38 @@
           "isWebExtension": true,
           "isExperiment": true,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1044866/attachment_viewer_view_in_a_tab_slideshow-3.4.12-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "immich-picker@thomasbella.invalid",
+      "slug": "immich-photo-picker",
+      "name": "Immich Photo Picker for Thunderbird",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990924-32.png?modified=24f0695b",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990924-48.png?modified=24f0695b",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990924-64.png?modified=24f0695b",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990924-128.png?modified=24f0695b",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990924-256.png?modified=24f0695b",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990924-512.png?modified=24f0695b"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "0.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057738/immich_photo_picker_for_thunderbird-0.1.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "0.1.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057738/immich_photo_picker_for_thunderbird-0.1.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -24409,18 +24509,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "0.9.0",
+          "extVersion": "0.10.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1050359/omnisearch_for_thunderbird-0.9.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057509/omnisearch_for_thunderbird-0.10.0-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "0.9.0",
+          "extVersion": "0.10.0",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1050359/omnisearch_for_thunderbird-0.9.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057509/omnisearch_for_thunderbird-0.10.0-tb.xpi?src="
         }
       ],
       "badges": []
@@ -25161,6 +25261,38 @@
           "isWebExtension": true,
           "isExperiment": false,
           "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1046011/parashare_filelink-1.0.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
+      "id": "partiful-wrapper@pkfat.net",
+      "slug": "partiful-for-thunderbird",
+      "name": "Partiful for Thunderbird",
+      "icons": {
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990922-32.png?modified=e164a1d2",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990922-48.png?modified=e164a1d2",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990922-64.png?modified=e164a1d2",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990922-128.png?modified=e164a1d2",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990922-256.png?modified=e164a1d2",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990922-512.png?modified=e164a1d2"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.0.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057733/partiful_for_thunderbird-1.0.1-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.0.1",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057733/partiful_for_thunderbird-1.0.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -30855,18 +30987,18 @@
         {
           "appVersion": "162",
           "type": "release",
-          "extVersion": "1.5.0",
+          "extVersion": "1.7.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057705/text_expander_snippets_slashtype-1.5.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057739/text_expander_snippets_slashtype-1.7.1-tb.xpi?src="
         },
         {
           "appVersion": "153",
           "type": "current-esr",
-          "extVersion": "1.5.0",
+          "extVersion": "1.7.1",
           "isWebExtension": true,
           "isExperiment": false,
-          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057705/text_expander_snippets_slashtype-1.5.0-tb.xpi?src="
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057739/text_expander_snippets_slashtype-1.7.1-tb.xpi?src="
         }
       ],
       "badges": []
@@ -34735,6 +34867,38 @@
       "badges": []
     },
     {
+      "id": "thunderbird@receiptedit.com",
+      "slug": "receiptedit",
+      "name": "ReceiptEdit: Receipt Maker, Invoices and Sales Tax",
+      "icons": {
+        "32": "https://addons.thunderbird.net/static/img/addon-icons/default-32.png",
+        "48": "https://addons.thunderbird.net/static/img/addon-icons/default-48.png",
+        "64": "https://addons.thunderbird.net/static/img/addon-icons/default-64.png",
+        "128": "https://addons.thunderbird.net/static/img/addon-icons/default-128.png",
+        "256": "https://addons.thunderbird.net/static/img/addon-icons/default-256.png",
+        "512": "https://addons.thunderbird.net/static/img/addon-icons/default-512.png"
+      },
+      "compat": [
+        {
+          "appVersion": "162",
+          "type": "release",
+          "extVersion": "1.2.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057740/receiptedit_receipt_maker_invoices_and_sales_tax-1.2.0-tb.xpi?src="
+        },
+        {
+          "appVersion": "153",
+          "type": "current-esr",
+          "extVersion": "1.2.0",
+          "isWebExtension": true,
+          "isExperiment": false,
+          "url": "https://addons.thunderbird.net/thunderbird/downloads/file/1057740/receiptedit_receipt_maker_invoices_and_sales_tax-1.2.0-tb.xpi?src="
+        }
+      ],
+      "badges": []
+    },
+    {
       "id": "thunderbird@sendent.com",
       "slug": "nextcloud-for-thunderbird",
       "name": "Nextcloud for Thunderbird",
@@ -34801,7 +34965,7 @@
     {
       "id": "thunderbird@sprachverstand.hypercrisis",
       "slug": "sprachverstand",
-      "name": "Sprachverstand",
+      "name": "Sprachverstand - Ohne Gender",
       "icons": {
         "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990496-32.png?modified=5cbc6a74",
         "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990496-48.png?modified=5cbc6a74",
@@ -38283,12 +38447,12 @@
       "slug": "winmail-dat-opener",
       "name": "Winmail.dat Opener",
       "icons": {
-        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-32.png?modified=1798052849",
-        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-48.png?modified=1798052849",
-        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-64.png?modified=1798052849",
-        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-128.png?modified=1798052849",
-        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-256.png?modified=1798052849",
-        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-512.png?modified=1798052849"
+        "32": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-32.png?modified=1798192249",
+        "48": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-48.png?modified=1798192249",
+        "64": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-64.png?modified=1798192249",
+        "128": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-128.png?modified=1798192249",
+        "256": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-256.png?modified=1798192249",
+        "512": "https://addons.thunderbird.net/user-media/addon_icons/990/990800-512.png?modified=1798192249"
       },
       "compat": [
         {
